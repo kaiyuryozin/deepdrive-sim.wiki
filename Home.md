@@ -17,7 +17,9 @@ UnrealベースのシミュレータとDeepdriveのPythonインタフェース
   * [Clean builds]()  
   * [PyCharm]()  
 # [Usage]()  
+[main repo](https://github.com/deepdrive/deepdrive) を　使用する
 # [Development]()  
+[あなたのGitHubユーザ名をあなたのUnrealアカウントに関連付ける](https://www.unrealengine.com/en-US/ue4-on-github)ことが必要です。
  ## [Windows]()  
  ## [Linux]()  
 LinuxのUnreal Editorは動作しますが、Windowsと同じではありません。したがって、Windowsでほとんどの開発を行い、その後Linuxでテスト/バグ修正するのが最も簡単です。
