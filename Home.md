@@ -39,9 +39,10 @@ Windowsでは、DeepDriveプロジェクトを右クリックしてスタート�
 
 [編集] - > [エディタの環境設定] - > [バックグラウンドで使用するCPUを少なくする]のチェックを外します
 Unrealでプロジェクトを開くと、SubstanceテクスチャがWindows専用のバージョンに更新されます。 これらのファイルが変更されたことを確認したら、次のコマンドを実行してチェックインしないようにすることができます
-
-`cd Content/TuningCars/Materials/Hangar/material/Substance`
-`git update-index --assume-unchanged $(git ls-files | tr '\n' ' ')`
+```
+cd Content/TuningCars/Materials/Hangar/material/Substance
+git update-index --assume-unchanged $(git ls-files | tr '\n' ' ')
+```
 
  ## [Linux]()  
 LinuxのUnreal Editorは動作しますが、Windowsと同じではありません。したがって、Windowsでほとんどの開発を行い、その後Linuxでテスト/バグ修正するのが最も簡単です。
