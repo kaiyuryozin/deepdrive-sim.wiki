@@ -17,7 +17,7 @@ UnrealベースのシミュレータとDeepdriveのPythonインタフェース
   * [Clean builds]()  
   * [PyCharm]()  
 # [Usage]()  
-[main repo](https://github.com/deepdrive/deepdrive)を使用する
+[main repo](https://github.com/deepdrive/deepdrive) を使用する
 # [Development]()  
 [あなたのGitHubユーザ名をあなたのUnrealアカウントに関連付ける](https://www.unrealengine.com/en-US/ue4-on-github)ことが必要です。
  ## [Windows]()  
