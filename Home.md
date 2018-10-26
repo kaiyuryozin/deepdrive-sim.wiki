@@ -20,7 +20,7 @@ UnrealベースのシミュレータとDeepdriveのPythonインタフェース
 # [Development]()  
  ## [Windows]()  
  ## [Linux]()  
-LinuxのUnreal Editorは動作しますが、Windowsと同じではありません。したがって、Windowsでほとんどの開発を行い、その後Linuxでテスト/バグ修正の問題が発生するのが最も簡単です。
+LinuxのUnreal Editorは動作しますが、Windowsと同じではありません。したがって、Windowsでほとんどの開発を行い、その後Linuxでテスト/バグ修正するのが最も簡単です。
 * Substance Plugin 4.14.0.17を使用してAllegorithmic版のUnrealをクローン：
 ```
 git clone git@github.com:Allegorithmic/UnrealEngine --branch 4.14.0.17
