@@ -21,24 +21,18 @@ UnrealベースのシミュレータとDeepdriveのPythonインタフェース
 # [Development]()  
 [あなたのGitHubユーザ名をあなたのUnrealアカウントに関連付ける](https://www.unrealengine.com/en-US/ue4-on-github)ことが必要です。
  ## [Windows]()  
-C ++ビルドツールでVisual Studio 2015を使用する
-
-エピックランチャー - > Unreal Enngineタブ - >ライブラリを使用してUnreal v4.14を入手
-
-Epic LauncherのMarketplaceからSubstance Pluginをインストールする
-
-rc.exeがPATHにあることを確認してください。これらの手順に従わない場合は、Visual Studio 11、x86の代わりにVisual Studio 14.0およびx64を使用してください。
-
-Unrealを開いてDeepDrive.uprojectを開きます - エラーがある場合は、詳細については保存済み/ログをチェックしてください
-
-Visual Studioプロジェクトの更新/作成
-
-Windowsでは、DeepDriveプロジェクトを右クリックしてスタートアッププロジェクトとして設定し、デバッグします。
-
-ウィンドウがフォーカスされていないときにゲームをフルスピードで実行する
-
-[編集] - > [エディタの環境設定] - > [バックグラウンドで使用するCPUを少なくする]のチェックを外します
-Unrealでプロジェクトを開くと、SubstanceテクスチャがWindows専用のバージョンに更新されます。 これらのファイルが変更されたことを確認したら、次のコマンドを実行してチェックインしないようにすることができます
+* C ++ビルドツールでVisual Studio 2015を使用する
+* Launcher -> Unreal Enngine tab -> Libraryを使用してUnreal v4.14を入手
+* Epic LauncherのMarketplaceからSubstance Pluginをインストールする
+* rc.exeがPATHにあることを確認してください。  
+　これらの手順に従わない場合は、Visual Studio 11、x86の代わりにVisual Studio 14.0およびx64を使用してください。
+* Unrealを開いてDeepDrive.uprojectを開きます - エラーがある場合は、詳細については保存済み/ログをチェックしてください
+* Visual Studioプロジェクトの更新/作成
+* Windowsでは、DeepDriveプロジェクトを右クリックしてスタートアッププロジェクトとして設定し、デバッグします。
+* ウィンドウがフォーカスされていないときにゲームをフルスピードで実行する
+* Uncheck Edit->Editor Preferences->Use Less CPU のチェックを外します
+* Unrealでプロジェクトを開くと、SubstanceテクスチャがWindows専用のバージョンに更新されます。 
+* これらのファイルが変更されたことを確認したら、次のコマンドを実行してチェックインしないようにすることができます
 ```
 cd Content/TuningCars/Materials/Hangar/material/Substance
 git update-index --assume-unchanged $(git ls-files | tr '\n' ' ')
