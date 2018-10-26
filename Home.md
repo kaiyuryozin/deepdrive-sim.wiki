@@ -30,7 +30,7 @@ UnrealベースのシミュレータとDeepdriveのPythonインタフェース
 * Visual Studioプロジェクトの更新/作成
 * Windowsでは、DeepDriveプロジェクトを右クリックしてスタートアッププロジェクトとして設定し、デバッグします。
 * ウィンドウがフォーカスされていないときにゲームをフルスピードで実行する
-* Uncheck Edit->Editor Preferences->Use Less CPU のチェックを外します
+  * Uncheck Edit->Editor Preferences->Use Less CPU のチェックを外します
 * Unrealでプロジェクトを開くと、SubstanceテクスチャがWindows専用のバージョンに更新されます。 
 * これらのファイルが変更されたことを確認したら、次のコマンドを実行してチェックインしないようにすることができます
 ```
